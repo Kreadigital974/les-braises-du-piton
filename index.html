@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les Braises du Piton — jeu gratuit pour PC | KréaDigital 974</title>
+<meta name="description" content="Petit jeu d'aventure 3D gratuit pour Windows, sur une île volcanique inspirée de La Réunion. Sans compte ni publicité.">
+<link rel="canonical" href="https://kreadigital974.com/jeu/">
+<meta property="og:title" content="Les Braises du Piton — jeu gratuit pour PC">
+<meta property="og:description" content="Retrouve les 5 braises sur une île volcanique inspirée de La Réunion.">
+<meta property="og:image" content="https://kreadigital974.com/jeu/depart.jpg">
+<meta name="theme-color" content="#FCF8EE">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:"Bricolage Grotesque";font-weight:700 800;font-display:swap;src:url(/assets/fonts/bricolage-grotesque-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:400;font-display:swap;src:url(/assets/fonts/instrument-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:500 600;font-display:swap;src:url(/assets/fonts/instrument-sans-latin-600-normal.woff2) format("woff2")}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#FCF8EE;color:#46546E;font:400 16px/1.5 "Instrument Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;position:relative;overflow-x:hidden}
+body::before,body::after{content:"";position:fixed;border-radius:50%;filter:blur(90px);pointer-events:none;z-index:0}
+body::before{width:420px;height:420px;top:-140px;right:-160px;background:rgba(42,82,152,.30)}
+body::after{width:380px;height:380px;bottom:-150px;left:-150px;background:rgba(200,168,78,.38)}
+main{position:relative;z-index:1;max-width:480px;margin:0 auto;padding:40px 20px 32px;text-align:center}
+.mk{width:76px;height:76px;margin:0 auto 14px;display:block;filter:drop-shadow(0 12px 24px rgba(15,34,68,.25))}
+h1{font:800 1.7rem/1.1 "Bricolage Grotesque",sans-serif;color:#0F2244;margin:0 0 6px;letter-spacing:-.02em}
+h1 span{color:#B08A28}
+.tag{margin:0 0 22px;font-size:.98rem}
+.pill{display:inline-block;padding:6px 14px;border-radius:999px;background:#C8A84E;color:#080C14;font:600 .74rem/1 "Instrument Sans";letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
+.soc{display:flex;justify-content:center;gap:14px;margin:0 0 26px}
+.soc a{display:grid;place-items:center;width:56px;height:56px;border-radius:18px;background:#fff;color:#0F2244;border:1px solid #ECE2C8;box-shadow:0 12px 26px -16px rgba(15,34,68,.45);transition:transform .15s}
+.soc a:hover{transform:translateY(-2px);color:#2A5298}
+.btns{display:flex;flex-direction:column;gap:14px;text-align:left}
+.b{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:28px;background:#fff;border:1px solid #ECE2C8;color:#0F2244;text-decoration:none;box-shadow:0 2px 4px rgba(15,34,68,.04),0 18px 36px -22px rgba(15,34,68,.40);transition:transform .15s,box-shadow .15s}
+.b:hover{transform:translateY(-2px)}
+.b .e{font-size:1.7rem;line-height:1;flex:none;width:40px;text-align:center}
+.b b{display:block;font:700 1.06rem/1.2 "Bricolage Grotesque",sans-serif}
+.b small{display:block;color:#46546E;font-size:.88rem;margin-top:2px}
+.b .go{margin-left:auto;color:#B08A28;font-weight:600;font-size:1.2rem}
+.b.offre{background:linear-gradient(135deg,#C8A84E,#D9BD67);border-color:#DCBE6E;color:#080C14}
+.b.offre small{color:#2A2310} .b.offre .go{color:#080C14}
+.b.offre .pill{background:#080C14;color:#C8A84E;margin:0 0 6px;padding:5px 10px;font-size:.66rem}
+.b.diag{background:#2A5298;border-color:#2A5298;color:#fff}
+.b.diag small{color:#DCE6F5} .b.diag .go{color:#C8A84E}
+.b.nuit{background:#080C14;border-color:#37507A;color:#E8EDF5}
+.b.nuit small{color:#93A1B5} .b.nuit .go{color:#C8A84E}
+footer{margin-top:28px;font-size:.82rem;color:#5A6A7E}
+footer a{color:#1B3A6B}
+:focus-visible{outline:2px solid #2A5298;outline-offset:3px}
+.shot{width:100%;height:auto;border-radius:22px;border:1px solid #ECE2C8;display:block;margin:0 0 14px}.bloc{background:#fff;border:1px solid #ECE2C8;border-radius:28px;padding:18px 20px;text-align:left;margin:14px 0}.bloc h2{font:800 1.15rem/1.2 "Bricolage Grotesque",sans-serif;color:#0F2244;margin:0 0 8px}.bloc p{margin:0 0 8px}.bloc ul{margin:0;padding-left:20px}
+</style>
+</head>
+<body>
+<main>
+  <a href="/" aria-label="Accueil KréaDigital 974"><svg class="mk" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#080C14"/><rect x=".5" y=".5" width="39" height="39" rx="9.5" fill="none" stroke="#C8A84E" stroke-opacity=".45"/><path fill-rule="evenodd" d="M20 6.5 33.5 20 20 33.5 6.5 20zM20 12.6 12.6 20 20 27.4 27.4 20z" fill="#C8A84E"/><path d="M12 9h5v9.2L25.6 9H32l-9.6 10.2L32.6 31H26l-7-8.3-2 2.1V31h-5z" fill="#F4F6F9" transform="translate(20 20) scale(.39) translate(-22.3 -20)"/></svg></a>
+  <span class="pill">Jeu gratuit · Windows</span>
+  <h1>Les Braises <span>du Piton</span></h1>
+  <p class="tag">Une île volcanique, 5 braises à retrouver et une colline à creuser à coups de boules de feu.</p>
+  <img class="shot" src="depart.jpg" width="1280" height="720" alt="Le personnage devant une pile de caisses, sur l'île au coucher du soleil">
+  <div class="btns">
+    <a class="b offre" href="https://github.com/Kreadigital974/les-braises-du-piton/releases/latest/download/LesBraisesDuPiton.zip"><span class="e" aria-hidden="true">🎮</span><span><b>Télécharger le jeu</b><small>Windows 64 bits · 62 Mo · gratuit</small></span><span class="go" aria-hidden="true">↓</span></a>
+    <a class="b" href="https://kreaadmin.gumroad.com/l/vlfzoo" target="_blank" rel="noopener"><span class="e" aria-hidden="true">🛍️</span><span><b>Le prendre sur Gumroad</b><small>Gratuit, mets 0 € comme prix</small></span><span class="go" aria-hidden="true">→</span></a>
+    <a class="b" href="https://github.com/Kreadigital974/les-braises-du-piton" target="_blank" rel="noopener"><span class="e" aria-hidden="true">📄</span><span><b>Page GitHub</b><small>Commandes, licences et nouveautés</small></span><span class="go" aria-hidden="true">→</span></a>
+  </div>
+  <div class="bloc"><h2>Installation</h2><p>Décompresse le fichier, puis ouvre <b>LesBraisesDuPiton.exe</b>. Le jeu n'est pas signé : si Windows affiche une alerte, choisis « Informations complémentaires », puis « Exécuter quand même ».</p><p>Sans compte, sans publicité et sans collecte de données.</p></div>
+  <video class="shot" controls playsinline preload="none" poster="depart.jpg" width="1280" height="720" aria-label="Vidéo d'une partie"><source src="partie.mp4" type="video/mp4"></video>
+  <img class="shot" src="colline.jpg" width="1280" height="720" alt="Le personnage devant la colline creusée">
+  <div class="bloc"><h2>Commandes</h2><ul><li>ZQSD ou flèches : bouger</li><li>Souris : regarder</li><li>Clic gauche : boule de feu</li><li>Espace : sauter · Maj : courir</li><li>Échap : libérer la souris · F11 : plein écran</li></ul></div>
+  <footer>contact@kreadigital974.com · <a href="tel:+262692782179">0692 78 21 79</a><br><a href="/mentions-legales.html">Mentions légales</a> · <a href="/confidentialite.html">Confidentialité</a></footer>
+</main>
+</body>
+</html>

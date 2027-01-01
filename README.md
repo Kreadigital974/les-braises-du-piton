@@ -2,7 +2,9 @@
 
 Un petit jeu d'aventure 3D **gratuit** pour Windows, sur une île volcanique inspirée de La Réunion.
 
-![Départ de l'île](images/depart.jpg)
+[![Extrait d'une partie](images/partie.gif)](https://github.com/Kreadigital974/les-braises-du-piton/releases/latest/download/braises-du-piton.mp4)
+
+**[Voir la vidéo complète (1 minute)](https://github.com/Kreadigital974/les-braises-du-piton/releases/latest/download/braises-du-piton.mp4)**, jouée par le pilote automatique du jeu.
 
 ## Télécharger
 
@@ -14,6 +16,8 @@ Un petit jeu d'aventure 3D **gratuit** pour Windows, sur une île volcanique ins
 Le jeu n'est pas signé : Windows peut afficher « Windows a protégé votre ordinateur ». Choisis *Informations complémentaires*, puis *Exécuter quand même*. L'empreinte du fichier est indiquée sur la page de la version.
 
 Aucun compte, aucune publicité, aucune collecte de données. Il faut une carte graphique compatible Vulkan.
+
+Le jeu est aussi sur [Gumroad](https://kreaadmin.gumroad.com/l/vlfzoo) (gratuit) et sur [kreadigital974.com/jeu](https://kreadigital974.com/jeu/).
 
 ## But du jeu
 
